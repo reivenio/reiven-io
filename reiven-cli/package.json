@@ -11,7 +11,7 @@
     "start": "node ./bin/reiven.mjs --help"
   },
   "dependencies": {
-    "@noble/post-quantum": "0.7.1",
-    "hash-wasm": "^4.12.0"
+    "@noble/post-quantum": "0.8.0",
+    "hash-wasm": "^4.13.0"
   }
 }
